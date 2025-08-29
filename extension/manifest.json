@@ -4,6 +4,8 @@
   "name": "My Next.js browser Extension",
   "description": "A browser extension built with Next.js",
 
+  "permissions": ["storage", "activeTab", "scripting"],
+
   "version": "1.0.1",
 
   "action": {
