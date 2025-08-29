@@ -2,14 +2,18 @@ import React from "react"
 
 const Home = () => {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <h1 className="text-xl font-medium">Welcome to MeetTrack</h1>
-      <h3>Powered with AI</h3>
-      <p className="text-center">
-        Transcribe, record & generate a report for your meetings All in one
-        place
-      </p>
-    </div>
+    <main className="bg-red-100 p-3 text-black">
+      <div className="bg-white rounded-lg">
+        <h1 className="text-lg font-medium whitespace-nowrap">
+          Welcome to MeetTrack
+        </h1>
+        <h3 className="text-sm whitespace-nowrap">Powered with AI</h3>
+        <p className="text-center whitespace-nowrap">
+          Live transcribe, record & generate a report for your meetings All in
+          one place.
+        </p>
+      </div>
+    </main>
   )
 }
 
