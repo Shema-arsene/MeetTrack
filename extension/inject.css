@@ -1,0 +1,61 @@
+#meet-sum-floating {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 999999;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial;
+}
+
+#meet-sum-floating .ms-card {
+  width: 320px;
+  background: radial-gradient(1000px 500px at 100% 100%, #0b1020, #0a0a0f 40%, #050508 100%);
+  color: #e5e7eb;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.45);
+  overflow: hidden;
+}
+
+.ms-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0));
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.ms-title { font-size: 14px; font-weight: 600; letter-spacing: 0.3px; }
+
+.ms-icon-btn {
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.04);
+  color: #fff;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+.ms-icon-btn:hover { background: rgba(255,255,255,0.08); }
+
+.ms-body { padding: 14px; }
+
+.ms-status { font-size: 12px; opacity: 0.8; margin-bottom: 10px; }
+
+.ms-actions { display: flex; gap: 8px; }
+
+.ms-btn {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.04);
+  color: #fff;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+  transition: transform .06s ease, background .2s ease;
+}
+.ms-btn:hover { background: rgba(255,255,255,0.08); transform: translateY(-1px); }
+.ms-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.ms-btn.ms-primary { background: linear-gradient(180deg, rgba(59,130,246,0.35), rgba(59,130,246,0.18)); border-color: rgba(59,130,246,0.45); }
+.ms-btn.ms-ghost { background: transparent; }

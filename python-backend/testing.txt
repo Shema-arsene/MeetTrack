@@ -1,0 +1,27 @@
+testing payload:
+{
+  "transcript": [
+    { "speaker": "Caleb", "text": "I think we should do the design first and implementation after that." },
+    { "speaker": "Spongebob", "text": "We could go with a quick MVP to test our ideas quickly." },
+    { "speaker": "Patrick", "text": "I agree with the MVP approach, then iterate on the design." },
+    { "speaker": "Caleb", "text": "Alright, let's assign tasks and set deadlines for the MVP." },
+    { "speaker": "Spongebob", "text": "Sounds good. I can take the frontend, Caleb can handle the backend." },
+    { "speaker": "Patrick", "text": "I'll help with QA and testing once the MVP is ready." }
+  ]
+}
+
+
+
+response:
+{
+  "transcript": [
+    "Caleb: I think we should do the design first and implementation after that.",
+    "Spongebob: We could go with a quick MVP to test our ideas quickly.",
+    "Patrick: I agree with the MVP approach, then iterate on the design.",
+    "Caleb: Alright, let's assign tasks and set deadlines for the MVP.",
+    "Spongebob: Sounds good. I can take the frontend, Caleb can handle the backend.",
+    "Patrick: I'll help with QA and testing once the MVP is ready."
+  ],
+  "summary": "The team decided to focus on creating a quick MVP first, with Caleb handling backend tasks, Spongebob the frontend, and Patrick managing QA. They agreed to assign tasks and set deadlines accordingly.",
+  "final_decision": "Proceed with MVP development and assign tasks to team members."
+}

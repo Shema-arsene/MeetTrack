@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Meet Summarizer (Hackathon Edition)",
+  "version": "1.0.0",
+  "description": "Capture Google Meet audio, attribute speakers, and summarize the meeting.",
+  "permissions": [
+    "scripting",
+    "activeTab",
+    "tabs",
+    "tabCapture",
+     "desktopCapture",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://meet.google.com/*",
+    "http://localhost:5001/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Meet Summarizer"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://meet.google.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "inject.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
